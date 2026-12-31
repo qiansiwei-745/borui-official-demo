@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <rect width="240" height="240" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2" />
+  <rect x="24" y="24" width="52" height="52" rx="6" fill="#FFFFFF" stroke="#0F3D7A" stroke-width="6" />
+  <rect x="38" y="38" width="24" height="24" rx="2" fill="#0F3D7A" />
+  <rect x="164" y="24" width="52" height="52" rx="6" fill="#FFFFFF" stroke="#0F3D7A" stroke-width="6" />
+  <rect x="178" y="38" width="24" height="24" rx="2" fill="#0F3D7A" />
+  <rect x="24" y="164" width="52" height="52" rx="6" fill="#FFFFFF" stroke="#0F3D7A" stroke-width="6" />
+  <rect x="38" y="178" width="24" height="24" rx="2" fill="#0F3D7A" />
+  <!-- Stylized decorative grid -->
+  <g fill="#1E293B" opacity="0.22">
+    <rect x="92" y="28" width="12" height="12" rx="2" />
+    <rect x="116" y="28" width="12" height="12" rx="2" />
+    <rect x="140" y="28" width="12" height="12" rx="2" />
+    <rect x="104" y="52" width="12" height="12" rx="2" />
+    <rect x="128" y="52" width="12" height="12" rx="2" />
+    <rect x="28" y="92" width="12" height="12" rx="2" />
+    <rect x="52" y="104" width="12" height="12" rx="2" />
+    <rect x="28" y="128" width="12" height="12" rx="2" />
+    <rect x="188" y="92" width="12" height="12" rx="2" />
+    <rect x="176" y="116" width="12" height="12" rx="2" />
+    <rect x="200" y="140" width="12" height="12" rx="2" />
+    <rect x="92" y="188" width="12" height="12" rx="2" />
+    <rect x="116" y="176" width="12" height="12" rx="2" />
+    <rect x="140" y="200" width="12" height="12" rx="2" />
+    <rect x="176" y="176" width="16" height="16" rx="2" />
+    <rect x="200" y="200" width="16" height="16" rx="2" />
+  </g>
+  <!-- Center badge -->
+  <rect x="74" y="88" width="92" height="64" rx="10" fill="#FFFFFF" stroke="#10B981" stroke-width="2" />
+  <text x="120" y="115" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="700" fill="#0F3D7A">铂瑞官方微信</text>
+  <text x="120" y="137" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#64748B">后台可上传替换</text>
+</svg>
